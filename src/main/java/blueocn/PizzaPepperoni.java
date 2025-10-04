@@ -1,0 +1,25 @@
+package blueocn;
+
+import java.util.ArrayList;
+
+public class PizzaPepperoni implements Pizza {
+
+  private ArrayList toppings = new ArrayList<String>();
+  private String name = "Pepperoni";
+
+  public PizzaPepperoni() {
+    toppings.add("cheese");
+    toppings.add("tomato");
+    toppings.add("pepperoni");
+  }
+
+
+  public ArrayList getToppings() {
+    return toppings;
+  }
+
+  public String getName() {
+    return name;
+  }
+
+}
